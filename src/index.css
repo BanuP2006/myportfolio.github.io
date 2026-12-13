@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0C0C0C;
+    color: #D7E2EA;
+    font-family: 'Kanit', sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #0C0C0C;
+    color: #D7E2EA;
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    min-height: 100vh;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.heading-gradient {
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: clamp(3rem, 11vw, 150px);
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.heading-gradient-dark {
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: clamp(3rem, 11vw, 150px);
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #1E242B 0%, #646973 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.contact-pill-btn {
+  background: linear-gradient(123deg, #18011F 7%, #B600A8 37%, #7621B0 72%, #BE4C00 100%);
+  outline: 2px solid #FFFFFF;
+  outline-offset: -3px;
+  box-shadow: inset 0 0 18px #7721B1;
+}
